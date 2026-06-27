@@ -1,0 +1,304 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:#f4f7fb;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 30px;
+    background:#002147;
+    color:white;
+    flex-wrap:wrap;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    border-radius:10px;
+}
+
+/* TITLE */
+header h1{
+    font-size:22px;
+    margin:0;
+    flex:1;
+    text-align:center;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:10px;
+    width:100%;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+    font-size:15px;
+    transition:0.3s;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter: blur(5px);
+}
+
+/* hover effect */
+nav a:hover{
+    background:#ff3b3b;
+    transform:translateY(-2px);
+}
+
+/* special buttons */
+nav a.login{
+    background:#00c853;
+}
+
+nav a.login:hover{
+    background:#00a844;
+}
+
+nav a.apply{
+    background:#ff3b3b;
+}
+
+nav a.apply:hover{
+    background:#e60023;
+}
+
+/* =========================
+   PAGE BANNER
+========================= */
+
+.page-banner{
+    background:linear-gradient(135deg,#002147,#00509e);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.page-banner h2{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.page-banner p{
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* =========================
+   HOSTEL SECTION
+========================= */
+
+.hostel-section{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:60px 20px;
+    background:white;
+    margin:30px auto;
+    width:90%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.hostel-section:hover{
+    transform:translateY(-5px);
+}
+
+.reverse{
+    flex-direction:row-reverse;
+    background:#f0f4ff;
+}
+
+/* IMAGE */
+.hostel-image img{
+    width:420px;
+    max-width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+    transition:0.4s;
+}
+
+.hostel-image img:hover{
+    transform:scale(1.05);
+}
+
+/* INFO */
+.hostel-info{
+    width:500px;
+}
+
+.hostel-info h2{
+    color:#002147;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.hostel-info p{
+    line-height:28px;
+    margin-bottom:20px;
+    color:#444;
+}
+
+/* TABLE */
+.hostel-info table{
+    width:100%;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.hostel-info table th,
+.hostel-info table td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+.hostel-info table th{
+    background:linear-gradient(135deg,#002147,#00509e);
+    color:white;
+}
+
+/* =========================
+   RULES
+========================= */
+
+.rules{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.rules h2{
+    color:#002147;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+.rules ul{
+    list-style:none;
+    padding:0;
+}
+
+.rules li{
+    background:white;
+    margin:15px auto;
+    width:60%;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.rules li:hover{
+    transform:scale(1.03);
+    background:#f0f4ff;
+}
+
+/* =========================
+   APPLY SECTION
+========================= */
+
+.apply-section{
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(135deg,#002147,#00509e);
+    color:white;
+}
+
+.apply-section button{
+    padding:15px 40px;
+    font-size:18px;
+    background:#ff3b3b;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.apply-section button:hover{
+    background:#00c853;
+    transform:scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#002147;
+    color:white;
+    margin-top:30px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    header h1{
+        font-size:18px;
+        margin-top:10px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hostel-section{
+        flex-direction:column;
+        width:95%;
+    }
+
+    .reverse{
+        flex-direction:column;
+    }
+
+    .hostel-image img{
+        width:100%;
+    }
+
+    .hostel-info{
+        width:100%;
+        margin-top:20px;
+    }
+
+    .rules li{
+        width:95%;
+    }
+}

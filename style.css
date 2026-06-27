@@ -1,0 +1,82 @@
+/* ===== Attractive Background ===== */
+
+body{
+margin:0;
+padding:0;
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+overflow-x:hidden;
+
+background:
+radial-gradient(circle at top left,
+rgba(0,217,255,0.18),
+transparent 30%),
+
+radial-gradient(circle at bottom right,
+rgba(0,255,255,0.15),
+transparent 25%),
+
+linear-gradient(
+135deg,
+#020617 0%,
+#0F172A 30%,
+#0B2545 70%,
+#081229 100%
+);
+
+background-attachment:fixed;
+
+color:white;
+}
+
+
+/* Glow Effect */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:-150px;
+left:-150px;
+
+width:350px;
+height:350px;
+
+background:#00D9FF;
+
+border-radius:50%;
+
+filter:blur(170px);
+
+opacity:.18;
+
+z-index:-1;
+
+}
+
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+right:-150px;
+bottom:-150px;
+
+width:350px;
+height:350px;
+
+background:#00FFFF;
+
+border-radius:50%;
+
+filter:blur(170px);
+
+opacity:.15;
+
+z-index:-1;
+
+}
